@@ -9,3 +9,10 @@ def searchProducts(query : str):
 def getProductDetails(productId : str):
     print(f"Calling getProductDetails tool for {productId}")
     return phs.getProductDetails(productId=productId)
+
+def getTools():
+    tools = []
+    tools.append(searchProducts)
+    tools.append(getProductDetails)
+    return tools 
+
