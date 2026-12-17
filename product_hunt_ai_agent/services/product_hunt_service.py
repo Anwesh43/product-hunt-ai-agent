@@ -35,7 +35,7 @@ class ProductHuntService:
                     results.append(obj)
             return results 
         except Exception as e:
-            return self._handleError(e)
+            return self._handleError(str(e))
 
     def getProductDetails(self, productId : str):
         try:
@@ -50,3 +50,4 @@ class ProductHuntService:
                 results = response["product_results"]
             return results 
         except Exception as e:
+            return self._handleError(str(e))
